@@ -1,0 +1,19 @@
+{
+  "name": "mylegaladvisorapp",
+  "version": "1.0.0",
+  "description": "A comprehensive legal advisor application built with Flutter and Firebase, connecting users with lawyers for consultations, appointments, and legal advice.",
+  "main": "migrate_messages.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase-admin": "^13.6.0"
+  }
+}
